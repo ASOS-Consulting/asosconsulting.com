@@ -138,7 +138,7 @@ function Contact() {
       <section className="asos-section" id="contact">
         <h2>Contact Us</h2>
         <p><strong>Address:</strong> No 2 Hamsa Sakwa Close, Off Adamu Aliero crescent, Guzape, Abuja, Nigeria</p>
-        <p><strong>Phone:</strong> +234 903 149 2331</p>
+        <p><strong>Phone:</strong>+234 904 410 0346</p>
         <p><strong>Email:</strong> info@asosconsulting.com</p>
         <div className="asos-map">
           {/* Embedded Google Map placeholder */}

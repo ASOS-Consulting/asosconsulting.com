@@ -1,0 +1,57 @@
+:root {
+  --asos-primary: #13395F;
+  --asos-bg: #fff;
+  --asos-text: #13395F;
+  --asos-accent: #2e5c87;
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color: var(--asos-text);
+  background-color: var(--asos-bg);
+  line-height: 1.6;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--asos-bg);
+  color: var(--asos-text);
+}
+
+a {
+  color: var(--asos-primary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: var(--asos-accent);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--asos-primary);
+  font-family: inherit;
+  margin-top: 0;
+}
+
+button {
+  border-radius: 6px;
+  border: 1px solid var(--asos-primary);
+  padding: 0.5em 1.2em;
+  font-size: 1em;
+  font-family: inherit;
+  background-color: var(--asos-primary);
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+button:hover {
+  background: var(--asos-accent);
+}
+
+* {
+  box-sizing: border-box;
+}

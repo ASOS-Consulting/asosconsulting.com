@@ -51,9 +51,39 @@ A professional, multi-page, static corporate website for ASOS Consulting Limited
 3. **Open your browser:**
    Visit the local URL provided (usually http://localhost:5173)
 
-## Deployment
-- Deploy to [Vercel](https://vercel.com/) or any static hosting provider.
-- Push to your main branch to trigger automatic deployment on Vercel.
+## Building and Deploying to Vercel
+
+### Prerequisites
+- Ensure you have a [Vercel account](https://vercel.com/signup).
+- Install [Node.js](https://nodejs.org/) and npm (Node Package Manager).
+
+### Steps to Deploy
+
+1. **Build the Project Locally:**
+   ```sh
+   npm run build
+   ```
+   This command will create a `dist` directory with the production-ready files.
+
+2. **Deploy to Vercel:**
+   - Push your project to a Git repository (e.g., GitHub, GitLab).
+   - Log in to your Vercel account and navigate to the dashboard.
+   - Click on "New Project" and import your Git repository.
+   - Configure the project settings:
+     - **Framework Preset:** Select "Vite" or "Other" if not listed.
+     - **Build Command:** `npm run build`
+     - **Output Directory:** `dist`
+   - Click "Deploy" to start the deployment process.
+
+3. **Access Your Deployed Site:**
+   - Once the deployment is complete, Vercel will provide a URL to access your site.
+   - You can also set up a custom domain in the Vercel project settings.
+
+### Additional Tips
+- **Environment Variables:** If your project requires environment variables, you can set them in the Vercel project settings.
+- **Continuous Deployment:** Vercel automatically deploys your site when you push changes to your Git repository.
+
+For more information, refer to the [Vercel documentation](https://vercel.com/docs).
 
 ## Customization
 - **Logo & Images:** Replace images in `public/` as needed.

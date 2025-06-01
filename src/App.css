@@ -94,12 +94,13 @@ body::before, body::after {
 }
 
 .asos-logo-large {
-  height: 880px;
-  width: 880px;
+  height: auto;
+  width: auto;
+  max-height: 240%;
+  max-width: 240%;
   object-fit: contain;
   display: block;
   margin: 0;
-  max-height: 100%;
 }
 
 .asos-tagline {
@@ -422,10 +423,11 @@ body::before, body::after {
     position: relative;
   }
   .asos-logo-large {
-    height: 140px;
-    width: 140px;
+    height: auto;
+    width: auto;
+    max-height: 360px;
+    max-width: 360px;
     margin-bottom: 0.3rem;
-    max-height: 140px;
   }
   .asos-main {
     padding: 0;
@@ -596,9 +598,10 @@ body::before, body::after {
     padding: 0.3rem 0.1rem 0.1rem 0.1rem;
   }
   .asos-logo-large {
-    height: 80px;
-    width: 80px;
-    max-height: 80px;
+    height: auto;
+    width: auto;
+    max-height: 240px;
+    max-width: 240px;
   }
   .asos-hero-content h2 {
     font-size: 1em;

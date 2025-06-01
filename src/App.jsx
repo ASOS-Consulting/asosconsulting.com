@@ -36,7 +36,7 @@ function Home() {
             <div className="asos-purpose-text">
               <h2>Our Purpose</h2>
               <p>
-                To empower institutions, businesses, and communities to operate at their highest potential — <strong>sustainably</strong>, <strong>transparently</strong>, and <strong>effectively</strong> — through <strong>insight-led advisory</strong> and tailored solutions.
+                To empower institutions, businesses, and communities to operate at their highest potential in a <strong>sustainable</strong>, <strong>transparent</strong>, and <strong>effective way</strong> through <strong>insight-led advisory</strong> and tailored solutions.
               </p>
             </div>
             <img src="/images/our-purpose.png" alt="Our Purpose" className="asos-purpose-img" />

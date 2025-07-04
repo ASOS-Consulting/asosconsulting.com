@@ -195,7 +195,7 @@ function App() {
     <div className="asos-mobile-frame">
       <div className="asos-app">
         <header className="asos-header">
-          <img src="/asos_logo.png" alt="ASOS Consulting Limited Logo" className="asos-logo-large" />
+          <img src="/ASOS-3.png" alt="ASOS Consulting Limited Logo" className="asos-logo-large" />
           <nav className="asos-nav">
             <Link to="/">Home</Link>
             <Link to="/about">About</Link>

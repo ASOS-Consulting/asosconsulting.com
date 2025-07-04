@@ -1,8 +1,8 @@
 :root {
-  --asos-primary: #13395F;
+  --asos-primary: #052758;
   --asos-bg: #fff;
-  --asos-text: #13395F;
-  --asos-accent: #2e5c87;
+  --asos-text: #052758;
+  --asos-accent: #052758;
   font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
   color: var(--asos-text);
   background-color: var(--asos-bg);

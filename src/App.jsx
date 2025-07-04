@@ -86,42 +86,42 @@ function About() {
         <div className="asos-services-cards">
           <div className="asos-services-card">
             <span className="asos-services-icon">
-              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><rect x="6" y="14" width="24" height="4" rx="2" fill="#13395F"/><rect x="10" y="20" width="16" height="4" rx="2" fill="#13395F"/><rect x="14" y="26" width="8" height="4" rx="2" fill="#13395F"/></svg>
+              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><rect x="6" y="14" width="24" height="4" rx="2" fill="#052758"/><rect x="10" y="20" width="16" height="4" rx="2" fill="#052758"/><rect x="14" y="26" width="8" height="4" rx="2" fill="#052758"/></svg>
             </span>
             <h3>Public Sector Advisory</h3>
             <p>Institutional reform, strategic planning, governance, risk, compliance, public finance management, e-Governance.</p>
           </div>
           <div className="asos-services-card">
             <span className="asos-services-icon">
-              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" stroke="#13395F" strokeWidth="4"/><rect x="12" y="12" width="12" height="12" rx="3" fill="#13395F"/></svg>
+              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" stroke="#052758" strokeWidth="4"/><rect x="12" y="12" width="12" height="12" rx="3" fill="#052758"/></svg>
             </span>
             <h3>Private Sector Consulting</h3>
             <p>Corporate strategy, restructuring, ESG, sustainability, SME advisory, investment readiness.</p>
           </div>
           <div className="asos-services-card">
             <span className="asos-services-icon">
-              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" stroke="#13395F" strokeWidth="4"/><path d="M18 6v24M6 18h24" stroke="#13395F" strokeWidth="3"/></svg>
+              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" stroke="#052758" strokeWidth="4"/><path d="M18 6v24M6 18h24" stroke="#052758" strokeWidth="3"/></svg>
             </span>
             <h3>Development Sector & Global Partnerships</h3>
             <p>Program design, multi-stakeholder engagement, MEL frameworks.</p>
           </div>
           <div className="asos-services-card">
             <span className="asos-services-icon">
-              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><rect x="8" y="8" width="20" height="20" rx="5" stroke="#13395F" strokeWidth="4"/><circle cx="18" cy="18" r="4" fill="#13395F"/></svg>
+              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><rect x="8" y="8" width="20" height="20" rx="5" stroke="#052758" strokeWidth="4"/><circle cx="18" cy="18" r="4" fill="#052758"/></svg>
             </span>
             <h3>Technology & Innovation Advisory</h3>
             <p>Digital transformation, automation, procurement modernization, data platforms.</p>
           </div>
           <div className="asos-services-card">
             <span className="asos-services-icon">
-              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><circle cx="18" cy="14" r="6" stroke="#13395F" strokeWidth="4"/><rect x="8" y="24" width="20" height="6" rx="3" fill="#13395F"/></svg>
+              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><circle cx="18" cy="14" r="6" stroke="#052758" strokeWidth="4"/><rect x="8" y="24" width="20" height="6" rx="3" fill="#052758"/></svg>
             </span>
             <h3>Human Capital & Capacity Development</h3>
             <p>Leadership, workforce strategy, training, e-learning.</p>
           </div>
           <div className="asos-services-card">
             <span className="asos-services-icon">
-              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><rect x="8" y="8" width="20" height="20" rx="5" stroke="#13395F" strokeWidth="4"/><path d="M14 22l4-4 4 4" stroke="#13395F" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/></svg>
+              <svg width="36" height="36" fill="none" viewBox="0 0 36 36"><rect x="8" y="8" width="20" height="20" rx="5" stroke="#052758" strokeWidth="4"/><path d="M14 22l4-4 4 4" stroke="#052758" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/></svg>
             </span>
             <h3>Research, Policy & Analytics</h3>
             <p>Policy research, market intelligence, impact assessments.</p>
@@ -203,9 +203,9 @@ function App() {
           </nav>
           <button className="asos-mobile-menu-btn" aria-label="Open menu" onClick={() => setDrawerOpen(true)}>
             <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect y="6" width="32" height="4" rx="2" fill="#13395F"/>
-              <rect y="14" width="32" height="4" rx="2" fill="#13395F"/>
-              <rect y="22" width="32" height="4" rx="2" fill="#13395F"/>
+              <rect y="6" width="32" height="4" rx="2" fill="#052758"/>
+              <rect y="14" width="32" height="4" rx="2" fill="#052758"/>
+              <rect y="22" width="32" height="4" rx="2" fill="#052758"/>
             </svg>
           </button>
           <MobileNavDrawer open={drawerOpen} onClose={() => setDrawerOpen(false)} />

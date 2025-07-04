@@ -124,7 +124,7 @@ body::before, body::after {
   width: 100%;
   min-height: 60vh;
   height: 60vh;
-  background: linear-gradient(120deg, rgba(19,57,95,0.7) 60%, rgba(46,92,135,0.7) 100%), url('/images/hero-section-bg.png') center/cover no-repeat;
+  background: linear-gradient(120deg, rgba(5,39,88,0.7) 60%, rgba(5,39,88,0.7) 100%), url('/images/hero-section-bg.png') center/cover no-repeat;
   position: relative;
   display: flex;
   align-items: center;
@@ -134,14 +134,14 @@ body::before, body::after {
 .asos-hero-content {
   position: relative;
   z-index: 2;
-  background: rgba(19, 57, 95, 0.65);
+  background: rgba(5, 39, 88, 0.65);
   color: #fff;
   padding: 2.5rem 2rem;
   border-radius: 16px;
   text-align: center;
   max-width: 600px;
   margin: 0 auto;
-  box-shadow: 0 2px 16px rgba(19,57,95,0.10);
+  box-shadow: 0 2px 16px rgba(5,39,88,0.10);
 }
 
 .asos-hero-content h2 {
@@ -163,7 +163,7 @@ body::before, body::after {
   color: var(--asos-primary);
   border: none;
   font-weight: 600;
-  box-shadow: 0 2px 8px rgba(19,57,95,0.10);
+  box-shadow: 0 2px 8px rgba(5,39,88,0.10);
   transition: background 0.2s, color 0.2s;
 }
 .asos-hero-content button:hover {
@@ -215,7 +215,7 @@ body::before, body::after {
 .asos-section {
   background: #fff;
   border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(19, 57, 95, 0.04);
+  box-shadow: 0 2px 8px rgba(5, 39, 88, 0.04);
   text-align: center;
   margin: 2.5rem 0;
   padding: 2.5rem 2rem;
@@ -279,7 +279,7 @@ body::before, body::after {
   margin-top: 1.5rem;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 2px 8px rgba(19, 57, 95, 0.08);
+  box-shadow: 0 2px 8px rgba(5, 39, 88, 0.08);
 }
 
 .asos-container {
@@ -302,7 +302,7 @@ body::before, body::after {
   justify-content: center;
   color: #b0b8c1;
   font-size: 2.2em;
-  box-shadow: 0 2px 8px rgba(19,57,95,0.06);
+  box-shadow: 0 2px 8px rgba(5,39,88,0.06);
 }
 
 .asos-section-graphic-img {
@@ -314,7 +314,7 @@ body::before, body::after {
   margin: 0 auto 1.5rem auto;
   border-radius: 16px;
   object-fit: cover;
-  box-shadow: 0 2px 8px rgba(19,57,95,0.08);
+  box-shadow: 0 2px 8px rgba(5,39,88,0.08);
 }
 
 .asos-footer-simple {
@@ -358,7 +358,7 @@ body::before, body::after {
 .asos-why-card {
   background: #fff;
   border-radius: 16px;
-  box-shadow: 0 2px 12px rgba(19,57,95,0.08);
+  box-shadow: 0 2px 12px rgba(5,39,88,0.08);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -368,7 +368,7 @@ body::before, body::after {
 }
 
 .asos-why-card:hover {
-  box-shadow: 0 4px 24px rgba(19,57,95,0.14);
+  box-shadow: 0 4px 24px rgba(5,39,88,0.14);
 }
 
 .asos-why-card-img {
@@ -514,7 +514,7 @@ body::before, body::after {
     display: block;
     margin: 0 auto 0.7rem auto;
     border-radius: 14px;
-    box-shadow: 0 2px 8px rgba(19,57,95,0.08);
+    box-shadow: 0 2px 8px rgba(5,39,88,0.08);
   }
   .asos-purpose-text {
     width: 100%;
@@ -619,7 +619,7 @@ body::before, body::after {
   max-width: 320px;
   height: 100vh;
   background: #fff;
-  box-shadow: -2px 0 16px rgba(19,57,95,0.12);
+  box-shadow: -2px 0 16px rgba(5,39,88,0.12);
   z-index: 1200;
   display: flex;
   flex-direction: column;
@@ -685,7 +685,7 @@ body::before, body::after {
 .asos-purpose-text p {
   font-size: 1.25em;
   font-weight: 500;
-  color: #13395F;
+  color: #052758;
 }
 
 .asos-purpose-img {
@@ -694,7 +694,7 @@ body::before, body::after {
   width: 38vw;
   height: auto;
   border-radius: 18px;
-  box-shadow: 0 2px 16px rgba(19,57,95,0.10);
+  box-shadow: 0 2px 16px rgba(5,39,88,0.10);
   display: block;
 }
 
@@ -723,7 +723,7 @@ body::before, body::after {
 .asos-services-card {
   background: #fff;
   border-radius: 16px;
-  box-shadow: 0 2px 12px rgba(19,57,95,0.08);
+  box-shadow: 0 2px 12px rgba(5,39,88,0.08);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -733,7 +733,7 @@ body::before, body::after {
 }
 
 .asos-services-card:hover {
-  box-shadow: 0 4px 24px rgba(19,57,95,0.14);
+  box-shadow: 0 4px 24px rgba(5,39,88,0.14);
 }
 
 .asos-services-card h3 {
@@ -766,11 +766,11 @@ body::before, body::after {
   width: 48px;
   height: 48px;
   margin-bottom: 1.1rem;
-  color: #13395F;
+  color: #052758;
   background: #f2f6fa;
   border-radius: 12px;
   font-size: 2em;
-  box-shadow: 0 1px 4px rgba(19,57,95,0.06);
+  box-shadow: 0 1px 4px rgba(5,39,88,0.06);
 }
 .asos-services-icon svg {
   width: 36px;
@@ -877,7 +877,7 @@ body::after {
   width: 100%;
   min-height: 60vh;
   height: 60vh;
-  background: linear-gradient(120deg, rgba(19,57,95,0.7) 60%, rgba(46,92,135,0.7) 100%), url('/images/hero-section-bg.png') center/cover no-repeat;
+  background: linear-gradient(120deg, rgba(5,39,88,0.7) 60%, rgba(5,39,88,0.7) 100%), url('/images/hero-section-bg.png') center/cover no-repeat;
   position: relative;
   display: flex;
   align-items: center;
@@ -888,14 +888,14 @@ body::after {
 .asos-about-hero-content {
   position: relative;
   z-index: 2;
-  background: rgba(19, 57, 95, 0.65);
+  background: rgba(5, 39, 88, 0.65);
   color: #fff;
   padding: 2.5rem 2rem;
   border-radius: 16px;
   text-align: center;
   max-width: 600px;
   margin: 0 auto;
-  box-shadow: 0 2px 16px rgba(19,57,95,0.10);
+  box-shadow: 0 2px 16px rgba(5,39,88,0.10);
 }
 
 .asos-about-hero-content h2 {

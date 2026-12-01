@@ -3,6 +3,7 @@ import privacyContent from './privacy-content';
 import termsContent from './terms-content';
 import './App.css'
 import { useState, useEffect } from 'react';
+import { assetUrl } from './assetUrl.js';
 
 function MobileNavDrawer({ open, onClose }) {
   return (
@@ -39,29 +40,29 @@ function Home() {
                 To empower institutions, businesses, and communities to operate at their highest potential in a <strong>sustainable</strong>, <strong>transparent</strong>, and <strong>effective way</strong> through <strong>insight-led advisory</strong> and tailored solutions.
               </p>
             </div>
-            <img src="/images/our-purpose.png" alt="Our Purpose" className="asos-purpose-img" />
+            <img src={assetUrl('images/our-purpose.png')} alt="Our Purpose" className="asos-purpose-img" />
           </div>
         </section>
         <section className="asos-section asos-why-section">
           <h2>Why ASOS?</h2>
           <div className="asos-why-cards">
             <div className="asos-why-card">
-              <img src="/images/asos-why-card-img-1.png" alt="Global Standards, Local Expertise" className="asos-why-card-img" />
+              <img src={assetUrl('images/asos-why-card-img-1.png')} alt="Global Standards, Local Expertise" className="asos-why-card-img" />
               <h3>Global Standards, Local Expertise</h3>
               <p>We bring the rigour of global methodologies and tailor them to the local context for maximum relevance and sustainability.</p>
             </div>
             <div className="asos-why-card">
-              <img src="/images/asos-why-card-img-2.png" alt="Insight-Driven" className="asos-why-card-img" />
+              <img src={assetUrl('images/asos-why-card-img-2.png')} alt="Insight-Driven" className="asos-why-card-img" />
               <h3>Insight-Driven</h3>
               <p>Our work is guided by data, policy intelligence, and field experience.</p>
             </div>
             <div className="asos-why-card">
-              <img src="/images/asos-why-card-img-3.png" alt="Collaborative Approach" className="asos-why-card-img" />
+              <img src={assetUrl('images/asos-why-card-img-3.png')} alt="Collaborative Approach" className="asos-why-card-img" />
               <h3>Collaborative Approach</h3>
               <p>We co-create with clients, ensuring buy-in, ownership, and lasting impact.</p>
             </div>
             <div className="asos-why-card">
-              <img src="/images/asos-why-card-img-4.png" alt="Cross-Sectoral Reach" className="asos-why-card-img" />
+              <img src={assetUrl('images/asos-why-card-img-4.png')} alt="Cross-Sectoral Reach" className="asos-why-card-img" />
               <h3>Cross-Sectoral Reach</h3>
               <p>From boardrooms to grassroots, we bridge the public, private, and civil sectors for integrated outcomes.</p>
             </div>
@@ -195,7 +196,7 @@ function App() {
     <div className="asos-mobile-frame">
       <div className="asos-app">
         <header className="asos-header">
-          <img src="/ASOS-3.png" alt="ASOS Consulting Limited Logo" className="asos-logo-large" />
+          <img src={assetUrl('ASOS-3.png')} alt="ASOS Consulting Limited Logo" className="asos-logo-large" />
           <nav className="asos-nav">
             <Link to="/">Home</Link>
             <Link to="/about">About</Link>

@@ -124,7 +124,7 @@ body::before, body::after {
   width: 100%;
   min-height: 60vh;
   height: 60vh;
-  background: linear-gradient(120deg, rgba(5,39,88,0.7) 60%, rgba(5,39,88,0.7) 100%), url('/images/hero-section-bg.png') center/cover no-repeat;
+  background: linear-gradient(120deg, rgba(5,39,88,0.7) 60%, rgba(5,39,88,0.7) 100%), var(--hero-bg-image) center/cover no-repeat;
   position: relative;
   display: flex;
   align-items: center;
@@ -877,7 +877,7 @@ body::after {
   width: 100%;
   min-height: 60vh;
   height: 60vh;
-  background: linear-gradient(120deg, rgba(5,39,88,0.7) 60%, rgba(5,39,88,0.7) 100%), url('/images/hero-section-bg.png') center/cover no-repeat;
+  background: linear-gradient(120deg, rgba(5,39,88,0.7) 60%, rgba(5,39,88,0.7) 100%), var(--hero-bg-image) center/cover no-repeat;
   position: relative;
   display: flex;
   align-items: center;
